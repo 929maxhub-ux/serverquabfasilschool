@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1.0"><title>سجل الطلاب</title><style>
+*{box-sizing:border-box}body{font-family:Arial,Tahoma,sans-serif;background:#f4f7f6;margin:0;color:#273238}.container{width:calc(100% - 32px);max-width:1180px;margin:auto;padding:24px 0 45px}.topbar{background:#fff;border-radius:16px;padding:20px 24px;display:flex;justify-content:space-between;align-items:center;gap:15px;flex-wrap:wrap;margin-bottom:24px;}.school-logo{width:68px;height:68px;object-fit:contain}.welcome{margin:0;font-size:25px;color:#263238}.subtle{color:#778187;margin:7px 0 0}.actions{display:flex;gap:8px;flex-wrap:wrap}.button{border:0;border-radius:8px;padding:10px 16px;font:inherit;cursor:pointer;background:#1677c8;color:#fff}.button:hover{background:#105d9d}.secondary{background:#68747c}.secondary:hover{background:#515b61}.danger{background:#d64545}.danger:hover{background:#ac3030}.success{background:#198754}.success:hover{background:#12633e}.section{background:#fff;border-radius:16px;padding:24px;margin-bottom:18px;}.section-title{margin:0 0 18px;font-size:22px}.grade-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}.grade-card{position:relative;overflow:hidden;min-height:150px;border:1px solid #dfe8e5;border-radius:14px;background:linear-gradient(145deg,#fff,#f3f9f7);padding:25px 15px;text-align:center;cursor:pointer;font:700 22px Arial;color:#263238;}.grade-card:after{content:'📚';position:absolute;left:12px;top:10px;font-size:31px;opacity:.82}.grade-card:before{content:'';position:absolute;width:90px;height:90px;border-radius:50%;background:#d8eee5;left:-35px;bottom:-38px}.grade-card:hover{border-color:#1677c8;background:#f2f9ff;}.grade-card span{position:relative;z-index:1;display:block;margin-top:27px}.class-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:14px}.class-card{border:1px solid #dfe5e3;border-radius:10px;background:#fff;padding:20px 15px;text-align:center;cursor:pointer;font:700 18px Arial;color:#333}.class-card:hover{border-color:#1677c8;background:#f8fbff}.class-card small{display:block;color:#777;margin-top:7px;font:13px Arial}.hidden{display:none}.back{margin-bottom:16px}.toolbar{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;margin-bottom:16px}.toolbar-actions{display:flex;align-items:center;gap:8px;flex-wrap:wrap}.date-input{padding:9px;border:1px solid #cdd6d3;border-radius:7px;font:inherit}.save-note{display:none;color:#198754;font-size:14px;margin:0}.student-list{display:flex;flex-direction:column;gap:9px}.student-row{display:flex;align-items:center;justify-content:space-between;gap:12px;border:1px solid #e2e6e5;border-radius:9px;padding:12px 14px;background:#fff}.student-name{font-size:16px}.student-number{color:#777;margin-left:8px}.status-buttons{display:flex;gap:6px;flex-wrap:wrap}.status-button{border:1px solid #ccd4d2;border-radius:6px;padding:7px 10px;background:#fff;color:#444;cursor:pointer;font:inherit}.status-button.active.present{background:#198754;color:#fff;border-color:#198754}.status-button.active.absent{background:#dc3545;color:#fff;border-color:#dc3545}.status-button.active.late{background:#fd7e14;color:#fff;border-color:#fd7e14}.status-button.active.full{background:#8e1b1b;color:#fff;border-color:#8e1b1b}@media(max-width:700px){.brand{display:flex;align-items:center;gap:10px}.school-logo{width:54px;height:54px}.container{width:calc(100% - 20px);padding-top:10px}.topbar,.section{border-radius:12px;padding:17px}.grade-grid{grid-template-columns:repeat(2,1fr);gap:10px}.grade-card{min-height:118px;font-size:18px;padding:17px 8px}.grade-card:after{font-size:25px;left:8px}.grade-card span{margin-top:22px}.welcome{font-size:21px}.student-row{align-items:flex-start;flex-direction:column}.status-buttons{width:100%}.status-button{flex:1}.toolbar-actions{width:100%}.toolbar-actions .button,.toolbar-actions .date-input{flex:1}}@media(max-width:380px){.grade-grid{grid-template-columns:1fr 1fr}.grade-card{min-height:105px;font-size:16px}}
+.supporters{border-top:1px solid #526269;margin-top:15px;padding-top:14px}.supporters strong{display:block;margin-bottom:7px}.supporters span{display:inline-block;margin:3px 6px;color:#d9e1e3}.site-footer{background:#263238;color:#fff;border-radius:10px;padding:22px;margin-top:20px;text-align:center}.site-footer h3{margin:0 0 8px;font-size:18px}.site-footer p{margin:6px 0;color:#d9e1e3}.site-footer a{color:#fff;text-decoration:none;margin:0 7px}.site-footer a:hover{text-decoration:underline}.feedback{display:inline-block;background:#40545c;border-radius:6px;padding:9px 14px;margin:10px 0 12px}.footer-links{line-height:2}.period-bar{margin:0 0 14px}.period-chips{display:flex;flex-wrap:wrap;gap:6px;margin-top:10px}.chip{border:1px solid #ccd4d2;border-radius:18px;padding:6px 12px;background:#fff;color:#444;cursor:pointer;font:13px Arial}.chip.sched{border-color:#1677c8;color:#1677c8}.chip.active{background:#1677c8;border-color:#1677c8;color:#fff}.chip.done:after{content:' ✓'}.period-hint{margin:8px 0 0;color:#5f6d73;font-size:14px}.period-hint.warn{color:#b26a00}.fullday-flag{display:inline-block;background:#d32f2f;color:#fff;border-radius:12px;padding:2px 10px;font-size:12px;font-weight:700;margin-inline-start:8px;white-space:nowrap}.fullday-flag:before{content:"";display:inline-block;width:8px;height:8px;border-radius:50%;background:#fff;margin-inline-end:5px}.save-note.err{color:#c63d3d}.toolbar-actions select.date-input{min-width:190px}.site-footer,.site-footer a,.site-footer span,.site-footer p{overflow-wrap:anywhere;word-break:break-word}.container{overflow-x:hidden}@media(max-width:700px){.toolbar-actions select.date-input{min-width:0;flex:1 1 100%}.toolbar-actions .button{flex:1 1 40%}}.notices{margin:0 0 14px}.notice{background:#fff;border:1px solid #e0c58a;border-right:6px solid #e09527;border-radius:10px;padding:12px 14px;margin-bottom:8px;display:flex;gap:12px;align-items:center;flex-wrap:wrap}.notice.new{background:#fff8e8;box-shadow:0 2px 10px rgba(224,149,39,.25)}.notice.cancel{border-color:#e3b3b3;border-right-color:#c63d3d;background:#fdf1f1}.notice .nt{flex:1 1 240px;line-height:1.7}.notice .nt b{display:block}.notice .badge{display:inline-block;background:#e09527;color:#fff;border-radius:10px;padding:1px 8px;font-size:12px;margin-inline-start:6px}.notice button{padding:7px 12px;font-size:13px}.notice-tools{margin:0 0 10px;font-size:13px;color:#59666b}
+.cheer{display:none;background:linear-gradient(135deg,#eaf6ef,#f6fbf8);border:1px solid #bfe0cc;border-right:6px solid #198754;border-radius:10px;padding:12px 16px;margin:0 0 14px}.cheer.on{display:block}.cheer .ct{font-weight:bold;color:#146c3f;line-height:1.7}.cheer .cp{height:8px;background:#d7eadf;border-radius:6px;margin-top:8px;overflow:hidden}.cheer .cp i{display:block;height:100%;background:#198754;border-radius:6px;transition:width .5s}.cheer small{display:block;color:#4f6b5c;margin-top:5px}.cheer-toast{position:fixed;left:50%;bottom:22px;transform:translate(-50%,30px);opacity:0;z-index:9999;background:#146c3f;color:#fff;padding:12px 18px;border-radius:12px;max-width:min(92vw,520px);text-align:center;line-height:1.7;box-shadow:0 6px 24px rgba(0,0,0,.25);transition:all .4s;pointer-events:none}.cheer-toast.show{opacity:1;transform:translate(-50%,0)}.cheer-toast.gold{background:#b26a00}
+</style></head><body><main class="container"><header class="topbar"><div class="brand"><img class="school-logo" src="assets/school-logo.png" alt="شعار المدرسة"><div><h1 class="welcome">أهلاً بك <span id="username"></span></h1><p class="subtle">الحضور والغياب</p></div></div><div class="actions"><button class="button secondary" onclick="location.href='account.html'">الحساب</button><button class="button danger" onclick="logout()">تسجيل الخروج</button></div></header><div id="notices" class="notices"></div><div id="cheer" class="cheer"></div><section id="gradesView" class="section"><h2 class="section-title">اختر المرحلة الدراسية</h2><div id="grades" class="grade-grid"></div></section><section id="classesView" class="section hidden"><button class="button secondary back" onclick="showGrades()">العودة للمراحل</button><h2 id="classesTitle" class="section-title"></h2><div id="classes" class="class-grid"></div></section><section id="studentsView" class="section hidden"><button class="button secondary back" onclick="showClasses()">العودة للفئات</button><div class="toolbar"><h2 id="studentsTitle" class="section-title"></h2><div class="toolbar-actions"><input id="attendanceDate" class="date-input" type="date"><select id="periodSelect" class="date-input" title="الحصة"></select><button class="button secondary" onclick="markAllPresent()">الكل حاضر</button><button class="button success" onclick="saveAttendance()">حفظ</button><span id="saveNote" class="save-note">تم الحفظ</span></div></div><div class="period-bar"><div id="periodChips" class="period-chips"></div><p id="periodHint" class="period-hint"></p></div><div id="students" class="student-list"></div></section><footer class="site-footer"><h3>إرسال ملاحظات أو التواصل معنا</h3><a class="feedback" href="mailto:l9281759@gmail.com?subject=ملاحظات%20حول%20الموقع">إرسال ملاحظات</a><div class="footer-links"><a href="https://www.instagram.com/ggofme009/" target="_blank" rel="noopener noreferrer">Instagram</a><a href="https://www.youtube.com/@GGOFME009" target="_blank" rel="noopener noreferrer">YouTube</a><a href="https://gamejolt.com/@GGOFME009" target="_blank" rel="noopener noreferrer">GameJolt</a><a href="mailto:l9281759@gmail.com">l9281759@gmail.com</a></div><div class="supporters"><strong>فئة الداعمين</strong><span>الأستاذ شهاب بن يوسف بن خلفان الحسني</span><span>الأستاذ إبراهيم بن سعيد بن حسين الشبيبي — نائب مدير المدرسة</span><span>الأستاذ أيمن بن منصور بن محمد الوهيبي — مشرف مصادر التعلم</span><span>نواف — طالب الصف التاسع 6</span><span>قيصر بن يعقوب بن خليفه اليعربي — التاسع 8</span><span>احمد ممتاز عبدالسلام — التاسع 8</span><span>علي بن عقيل بن حسين جواد الزعابي — التاسع 8</span><span>جماعة المصادر</span><span>جماعة تقنية المعلومات</span><span>جماعة العلوم</span></div><p>مطور بواسطة إبراهيم الندابي</p><p>© 2026 إبراهيم الندابي — جميع الحقوق محفوظة</p><p>الأفكار والحقوق الفكرية واللمسات التصميمية والتوجيهات الخاصة بهذا الموقع محفوظة لصاحبها، ولا يجوز نسخها أو إعادة استخدامها دون إذن.</p></footer></main><script src="students-data.js"></script><script>
+function getAuth(){try{return JSON.parse(localStorage.getItem('workstationAuth')||'null')}catch(e){return null}}
+const auth=getAuth();if(!auth||!auth.username)location.replace('login.html');else if(auth.username==='admin'){document.documentElement.style.display='none';location.replace('admin.html')}
+document.getElementById('username').textContent=auth?auth.username:'';
+/* الاسم المعروض: الاسم الذي اختاره المعلم في إعدادات الحساب، وإلا الاسم الأصلي من دليل المعلمين، وإلا اسم المستخدم */
+if(auth&&auth.username)Promise.all([fetch('teacher-directory.json').then(r=>r.json()),fetch('/api/profiles',{cache:'no-store'}).then(r=>r.json())]).then(r=>{const t=r[0].find(x=>x.username===auth.username),o=r[1].profiles&&r[1].profiles[auth.username],n=(o&&o.name)||(t&&t.name);if(n)document.getElementById('username').textContent=n}).catch(()=>{});
+const gradesView=document.getElementById('gradesView'),classesView=document.getElementById('classesView'),studentsView=document.getElementById('studentsView'),
+grades=document.getElementById('grades'),classes=document.getElementById('classes'),students=document.getElementById('students'),
+dateInput=document.getElementById('attendanceDate'),periodSelect=document.getElementById('periodSelect'),periodChips=document.getElementById('periodChips'),periodHint=document.getElementById('periodHint'),saveNote=document.getElementById('saveNote');
+let selectedGrade='',selectedClass='',pendingRecords={},mySchedule=[],serverDay={},dirty=false;
+const gradeOrder=['السادس','السابع','الثامن','التاسع'];
+const DAY_NAMES=['الأحد','الإثنين','الثلاثاء','الأربعاء','الخميس','الجمعة','السبت'];
+const PERIOD_TIMES={1:['07:10','07:55'],2:['08:00','08:40'],3:['08:45','09:25'],4:['09:30','10:10'],5:['10:35','11:15'],6:['11:20','12:00'],7:['12:05','12:45'],8:['12:50','13:30']};
+function localISO(d){return d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0')}
+dateInput.value=localISO(new Date());
+function dayName(iso){return DAY_NAMES[new Date(iso+'T00:00:00').getDay()]}
+function nowPeriod(){const t=new Date(),m=t.getHours()*60+t.getMinutes();for(const p in PERIOD_TIMES){const a=PERIOD_TIMES[p][0].split(':'),b=PERIOD_TIMES[p][1].split(':');if(m>=(+a[0])*60+(+a[1])&&m<=(+b[0])*60+(+b[1]))return p}return ''}
+
+/* جدول المعلم (حصصه الأسبوعية) من schedules.json */
+fetch('schedules.json',{cache:'no-store'}).then(r=>r.json()).then(list=>{mySchedule=(list||[]).filter(x=>x.teacher===auth.username&&x.active!==false&&x.type!=='reserve');if(selectedClass)refreshPeriods(true)}).catch(()=>{});
+
+function showGrades(){setTimeout(sendPresence,0);gradesView.classList.remove('hidden');classesView.classList.add('hidden');studentsView.classList.add('hidden')}
+function showClasses(){setTimeout(sendPresence,0);gradesView.classList.add('hidden');classesView.classList.remove('hidden');studentsView.classList.add('hidden')}
+function showStudents(){setTimeout(sendPresence,300);gradesView.classList.add('hidden');classesView.classList.add('hidden');studentsView.classList.remove('hidden')}
+
+/* التخزين المحلي: لكل (تاريخ + مرحلة + فئة + حصة) */
+function storageKey(){return 'attendance_'+dateInput.value+'_'+selectedGrade+'_'+selectedClass+'_'+periodSelect.value}
+function getSaved(){if(!periodSelect.value)return{};try{return JSON.parse(localStorage.getItem(storageKey())||'{}')}catch(e){return{}}}
+function pushAttendance(date,grade,cls,period,records){
+  return fetch('/api/attendance',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({date:date,grade:grade,cls:cls,period:period,teacher:auth.username,records:records})}).then(r=>{if(!r.ok)throw new Error('http '+r.status)});
+}
+function syncLocalAttendance(){
+  try{Object.keys(localStorage).forEach(function(k){
+    var m=/^attendance_(\d{4}-\d{2}-\d{2})_([^_]+)_([^_]+)_([1-8])$/.exec(k);if(!m)return;
+    var r;try{r=JSON.parse(localStorage.getItem(k)||'{}')}catch(e){return}
+    if(r&&Object.keys(r).length)pushAttendance(m[1],m[2],m[3],m[4],r).catch(function(){});
+  })}catch(e){}
+}
+
+/* ما سُجّل على الخادم لهذا اليوم (من أي معلم) لإظهار علامة ✓ على الحصص المسجّلة */
+function loadServerDay(){
+  const d=dateInput.value;
+  return fetch('/api/attendance?date='+encodeURIComponent(d),{cache:'no-store'}).then(r=>r.ok?r.json():{}).then(data=>{if(d===dateInput.value){serverDay=data||{};}}).catch(()=>{});
+}
+function scheduledPeriods(){
+  const d=dayName(dateInput.value),gc=selectedGrade+' '+selectedClass;
+  return mySchedule.filter(x=>x.day===d&&x.gradeClass===gc).map(x=>String(x.period)).filter((v,i,a)=>a.indexOf(v)===i).sort((a,b)=>a-b);
+}
+function donePeriods(){
+  const pre=dateInput.value+'|'+selectedGrade+'|'+selectedClass+'|',out={};
+  Object.keys(serverDay).forEach(k=>{if(k.indexOf(pre)!==0)return;const p=k.split('|')[4];if(p)out[p]=true});
+  for(let p=1;p<=8;p++){try{if(Object.keys(JSON.parse(localStorage.getItem('attendance_'+dateInput.value+'_'+selectedGrade+'_'+selectedClass+'_'+p)||'{}')).length)out[p]=true}catch(e){}}
+  return out;
+}
+function periodLabel(p){const t=PERIOD_TIMES[p];return 'الحصة '+p+' ('+t[0]+' - '+t[1]+')'}
+
+/* تعبئة قائمة الحصص واختيار الافتراضية: حصة المعلم مع هذه الفئة في هذا اليوم */
+function refreshPeriods(keepCurrent){
+  const sched=scheduledPeriods(),prev=keepCurrent?periodSelect.value:'';
+  periodSelect.innerHTML='<option value="">اختر الحصة</option>'+[1,2,3,4,5,6,7,8].map(p=>'<option value="'+p+'">'+periodLabel(p)+(sched.indexOf(String(p))>=0?' ★':'')+'</option>').join('');
+  let pick=prev;
+  if(!pick){const np=nowPeriod();pick=(np&&sched.indexOf(np)>=0)?np:(sched[0]||'')}
+  periodSelect.value=pick;
+  renderPeriodMeta(sched);
+  if(!keepCurrent||pick!==prev)loadRecords();
+}
+function renderPeriodMeta(sched){
+  sched=sched||scheduledPeriods();const done=donePeriods();
+  periodChips.innerHTML='';
+  for(let p=1;p<=8;p++){
+    const c=document.createElement('button');c.type='button';
+    c.className='chip'+(sched.indexOf(String(p))>=0?' sched':'')+(done[p]?' done':'')+(periodSelect.value===String(p)?' active':'');
+    c.textContent='الحصة '+p;c.title=periodLabel(p);
+    c.onclick=()=>{periodSelect.value=String(p);onPeriodChange()};
+    periodChips.appendChild(c);
+  }
+  if(!sched.length){periodHint.className='period-hint warn';periodHint.textContent='لا توجد لك حصة مع هذه الفئة في يوم '+dayName(dateInput.value)+' حسب الجدول — اختر الحصة يدوياً (مثلاً حصة احتياط).'}
+  else{periodHint.className='period-hint';periodHint.textContent='حصصك مع هذه الفئة يوم '+dayName(dateInput.value)+': '+sched.map(p=>'الحصة '+p).join('، ')+' (★ تعني حصة في جدولك، ✓ تعني أنها سُجّلت).'}
+}
+function onPeriodChange(){renderPeriodMeta();loadRecords()}
+periodSelect.addEventListener('change',onPeriodChange);
+
+/* تحميل سجل الحصة المختارة: الخادم أولاً (المصدر المعتمد) ثم نسخة الجهاز */
+function loadRecords(){
+  dirty=false;pendingRecords=getSaved();renderStudents();
+  const key=[dateInput.value,selectedGrade,selectedClass,auth.username,periodSelect.value].join('|'),ctx=storageKey();
+  if(!periodSelect.value)return;
+  loadServerDay().then(()=>{
+    renderPeriodMeta();
+    if(dirty||ctx!==storageKey())return;
+    const rec=serverDay[key];
+    if(rec&&rec.records)pendingRecords=Object.assign({},rec.records);renderStudents()
+  });
+}
+
+function saveAttendance(){
+  if(!periodSelect.value){saveNote.className='save-note err';saveNote.textContent='اختر الحصة أولاً';saveNote.style.display='inline';setTimeout(()=>saveNote.style.display='none',2500);return}
+  const d=dateInput.value,g=selectedGrade,c=selectedClass,p=periodSelect.value,recs=Object.assign({},pendingRecords);
+  localStorage.setItem(storageKey(),JSON.stringify(recs));
+  pushAttendance(d,g,c,p,recs).then(()=>{dirty=false;serverDay[[d,g,c,auth.username,p].join('|')]={records:recs};saveNote.className='save-note';saveNote.textContent='تم الحفظ (الحصة '+p+')';renderPeriodMeta();if(window.cheerAfterSave)window.cheerAfterSave()})
+    .catch(()=>{saveNote.className='save-note err';saveNote.textContent='حُفظ على جهازك فقط — تعذّر الاتصال بالخادم، سيُرسل تلقائياً عند فتح الصفحة لاحقاً'})
+    .then(()=>{saveNote.style.display='inline';setTimeout(()=>saveNote.style.display='none',3500)});
+  saveNote.className='save-note';saveNote.textContent='جارٍ الحفظ...';saveNote.style.display='inline';
+}
+function markAllPresent(){
+  if(!selectedClass)return;
+  window.STUDENT_DATA[selectedGrade][selectedClass].forEach(s=>{pendingRecords[s.name]='present'});
+  dirty=true;renderStudents();
+}
+
+function renderGrades(){grades.innerHTML='';gradeOrder.forEach(grade=>{if(!window.STUDENT_DATA||!window.STUDENT_DATA[grade])return;const card=document.createElement('button');card.className='grade-card';card.innerHTML='<span>'+grade+'</span>';card.onclick=()=>openGrade(grade);grades.appendChild(card)})}
+function openGrade(grade){selectedGrade=grade;document.getElementById('classesTitle').textContent='فئات المرحلة الدراسية '+grade;classes.innerHTML='';Object.keys(window.STUDENT_DATA[grade]).sort((a,b)=>Number(a)-Number(b)).forEach(n=>{const card=document.createElement('button');card.className='class-card';card.innerHTML=grade+' '+n+'<small>'+window.STUDENT_DATA[grade][n].length+' طالب</small>';card.onclick=()=>openClass(n);classes.appendChild(card)});showClasses()}
+function openClass(n){
+  selectedClass=n;serverDay={};
+  document.getElementById('studentsTitle').textContent=selectedGrade+' '+n;
+  showStudents();
+  refreshPeriods(false);
+  loadServerDay().then(()=>renderPeriodMeta());
+}
+/* علامة حمراء "غائب يوم كامل" بجانب الطالب عند باقي المعلمين: إذا سُجّل بزر "غائب يوم كامل" (في أي حصة) أو غائباً في الحصة الأولى */
+function fullDayAbsent(){
+  const out={};
+  if(!selectedClass)return out;
+  const pre=dateInput.value+'|'+selectedGrade+'|'+selectedClass+'|',firstRule=periodSelect.value!=='1';
+  function take(recs,onlyFull){Object.keys(recs||{}).forEach(n=>{if(recs[n]==='full'||(!onlyFull&&recs[n]==='absent'))out[n]=1})}
+  Object.keys(serverDay).forEach(k=>{if(k.indexOf(pre)!==0)return;const p=k.split('|')[4],first=(p===undefined||p===''||p==='0'||p==='1');take(serverDay[k]&&serverDay[k].records,!(first&&firstRule))});
+  for(let p=1;p<=8;p++){try{take(JSON.parse(localStorage.getItem('attendance_'+dateInput.value+'_'+selectedGrade+'_'+selectedClass+'_'+p)||'{}'),!(p===1&&firstRule))}catch(e){}}
+  return out;
+}
+function renderStudents(){
+  students.innerHTML='';
+  if(!selectedClass)return;
+  if(!periodSelect.value){const e=document.createElement('div');e.className='period-hint warn';e.textContent='اختر الحصة لعرض قائمة الطلاب وتسجيل الحضور.';students.appendChild(e);return}
+  const fullDay=fullDayAbsent();
+  window.STUDENT_DATA[selectedGrade][selectedClass].forEach(student=>{
+    const row=document.createElement('div'),name=document.createElement('div'),buttons=document.createElement('div');
+    row.className='student-row';name.className='student-name';name.innerHTML='<span class="student-number">'+student.number+'</span>'+escapeHtml(student.name)+(fullDay[student.name]?'<span class="fullday-flag" title="سُجّل غائباً في الحصة الأولى">غائب يوم كامل</span>':'');buttons.className='status-buttons';
+    [['present','حاضر'],['absent','غائب'],['late','متأخر'],['full','غائب يوم كامل']].forEach(([status,label])=>{
+      const b=document.createElement('button');b.className='status-button '+status+(pendingRecords[student.name]===status?' active':'');b.textContent=label;
+      b.onclick=()=>{pendingRecords[student.name]=status;dirty=true;buttons.querySelectorAll('.status-button').forEach(x=>x.classList.remove('active'));b.classList.add('active')};
+      buttons.appendChild(b);
+    });
+    row.append(name,buttons);students.appendChild(row);
+  });
+}
+function escapeHtml(v){return String(v).replace(/[&<>'"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;',"'":'&#39;','"':'&quot;'}[c]))}
+dateInput.addEventListener('change',()=>{if(selectedClass){serverDay={};refreshPeriods(false);loadServerDay().then(()=>renderPeriodMeta())}});
+function logout(){sendOffline();const u=auth&&auth.username;localStorage.removeItem('workstationAuth');location.replace('login.html')}
+/* نبضة الاتصال: تُعلِم الإدارة أن المعلم متصل وهل هو يسجّل الغياب الآن */
+function presencePayload(extra){
+  var rec=!studentsView.classList.contains('hidden')&&!!selectedClass&&!!periodSelect.value;
+  return Object.assign({username:auth.username,visible:!document.hidden,activity:rec?'recording':'idle',grade:rec?selectedGrade:'',cls:rec?selectedClass:'',period:rec?periodSelect.value:''},extra||{});
+}
+function sendPresence(){
+  if(!auth||!auth.username||auth.username==='admin')return;
+  fetch('/api/presence',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(presencePayload()),keepalive:true}).catch(function(){});
+}
+function sendOffline(){
+  if(!auth||!auth.username||auth.username==='admin')return;
+  try{navigator.sendBeacon('/api/presence',new Blob([JSON.stringify({username:auth.username,offline:true})],{type:'application/json'}))}catch(e){}
+}
+sendPresence();setInterval(sendPresence,20000);
+document.addEventListener('visibilitychange',sendPresence);
+[periodSelect].forEach(function(el){el.addEventListener('change',sendPresence)});
+renderGrades();syncLocalAttendance();
+/* ===== إشعارات حصص الاحتياط ===== */
+(function(){
+  if(!auth||!auth.username||auth.username==='admin')return;
+  var box=document.getElementById('notices'),notified={},DN=['الأحد','الإثنين','الثلاثاء','الأربعاء','الخميس','الجمعة','السبت'];
+  function e2(v){return String(v).replace(/[&<>"']/g,function(c){return({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'})[c]})}
+  function iso(){var d=new Date();return d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0')}
+  function label(r){return DN[new Date(r.date+'T00:00:00').getDay()]+' '+r.date+(r.date===iso()?' (اليوم)':'')}
+  function line(r){return 'الحصة '+r.period+' — '+r.gradeClass+(r.startTime?' ('+r.startTime+' - '+r.endTime+')':'')}
+  function post(ids){return fetch('/api/reserves/seen',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({username:auth.username,ids:ids})}).then(poll)}
+  window.noticeSeen=function(id){post([id])};
+  window.noticeSeenAll=function(){post(window.__noticeIds||[])};
+  window.enableBrowserNotices=function(){Notification.requestPermission().then(poll)};
+  function push(r,cancelled){
+    var k=r.id+(cancelled?':c':'');if(notified[k])return;notified[k]=1;
+    if(!('Notification' in window)||Notification.permission!=='granted')return;
+    try{new Notification(cancelled?'أُلغيت حصة احتياط':'لديك حصة احتياط',{body:label(r)+' — '+line(r)})}catch(e){}
+  }
+  function render(list){
+    var items=list.filter(function(r){return r.status==='cancelled'?!r.cancelSeenAt:true}).sort(function(a,b){return (a.date+a.period).localeCompare(b.date+b.period)});
+    window.__noticeIds=items.filter(function(r){return r.status==='cancelled'||!r.seenAt}).map(function(r){return r.id});
+    var html='';
+    items.forEach(function(r){
+      var c=r.status==='cancelled',isNew=!c&&!r.seenAt;
+      html+='<div class="notice '+(c?'cancel':isNew?'new':'')+'"><div class="nt"><b>'+(c?'أُلغيت حصة الاحتياط':'حصة احتياط')+(isNew?'<span class="badge">جديد</span>':'')+'</b>'+e2(label(r))+' — '+e2(line(r))+(r.note&&!c?'<br><small>'+e2(r.note)+'</small>':'')+'</div>'+((isNew||c)?'<button class="button secondary" onclick="noticeSeen(\''+e2(r.id)+'\')">تم الاطلاع</button>':'')+'</div>';
+      if(isNew)push(r,false);if(c)push(r,true);
+    });
+    if(window.__noticeIds.length>1)html+='<div class="notice-tools"><button class="button secondary" style="padding:6px 12px;font-size:13px" onclick="noticeSeenAll()">تم الاطلاع على الكل</button></div>';
+    if('Notification' in window&&Notification.permission==='default')html+='<div class="notice-tools">لتصلك إشعارات المتصفح عند تعيين احتياط جديد والصفحة مفتوحة: <button class="button secondary" style="padding:6px 12px;font-size:13px" onclick="enableBrowserNotices()">تفعيل الإشعارات</button></div>';
+    box.innerHTML=html;
+  }
+  function poll(){
+    return fetch('/api/reserves?teacher='+encodeURIComponent(auth.username)+'&from='+iso(),{cache:'no-store'}).then(function(r){return r.ok?r.json():{reserves:[]}}).then(function(d){render(d.reserves||[])}).catch(function(){});
+  }
+  poll();setInterval(function(){if(!document.hidden)poll()},30000);
+  document.addEventListener('visibilitychange',function(){if(!document.hidden)poll()});
+})();
+/* ===== عبارات تحفيزية + تقدّم تسجيل الحصص اليوم ===== */
+(function(){
+  if(!auth||!auth.username||auth.username==='admin')return;
+  var DN=['الأحد','الإثنين','الثلاثاء','الأربعاء','الخميس','الجمعة','السبت'],box=document.getElementById('cheer'),last=-1,toastT;
+  var AFTER=['جزاك الله خيراً، تسجيلك الدقيق يصنع فرقاً في متابعة طلابنا 🌟','شكراً لالتزامك، أنت من يبني انضباط المدرسة 👏','عمل رائع! كل حصة تُسجَّل في وقتها تُسهّل على الجميع','بارك الله في جهدك، انضباطك قدوة لطلابك','ممتاز! واصل على هذا الالتزام الجميل 💪','أحسنت، دقتك في التسجيل تخدم الطلاب وأولياء أمورهم','المعلم المنضبط يصنع جيلاً منضبطاً، شكراً لك 🌱','جهدك مُقدَّر ومشكور، استمر!'];
+  var DONE=['ما شاء الله! أكملت تسجيل جميع حصصك اليوم، شكراً لالتزامك وتميّزك 🏅','يوم مثالي! جميع حصصك مسجّلة، بارك الله فيك 🌟','التزام يُحتذى به! أنهيت تسجيل كل حصص اليوم 👏'];
+  function iso(d){d=d||new Date();return d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0')}
+  function pick(a){var i;do{i=Math.floor(Math.random()*a.length)}while(a.length>1&&i===last);last=i;return a[i]}
+  function toast(t,gold){
+    var e=document.getElementById('cheerToast');if(!e){e=document.createElement('div');e.id='cheerToast';e.className='cheer-toast';document.body.appendChild(e)}
+    e.textContent=t;e.className='cheer-toast show'+(gold?' gold':'');clearTimeout(toastT);toastT=setTimeout(function(){e.className='cheer-toast'+(gold?' gold':'')},4500);
+  }
+  /* حصص المعلم اليوم (الأساسية + الاحتياط المعيَّنة) وكم سُجّل منها */
+  function progress(){
+    var today=iso(),dn=DN[new Date().getDay()],get=function(u){return fetch(u,{cache:'no-store'}).then(function(r){if(!r.ok)throw 0;return r.json()})};
+    return Promise.all([get('schedules.json'),get('/api/attendance?date='+today),get('/api/reserves?teacher='+encodeURIComponent(auth.username)+'&from='+today).catch(function(){return{reserves:[]}})]).then(function(r){
+      var lessons={};
+      r[0].forEach(function(x){if(x.teacher===auth.username&&x.active!==false&&x.type!=='reserve'&&x.day===dn)lessons[x.period+'|'+x.gradeClass]=1});
+      (r[2].reserves||[]).forEach(function(x){if(x.date===today&&x.status!=='cancelled')lessons[x.period+'|'+x.gradeClass]=1});
+      var total=0,done=0;
+      Object.keys(lessons).forEach(function(k){
+        var p=k.split('|'),gc=p[1],i=gc.lastIndexOf(' '),rec=r[1][[today,gc.slice(0,i),gc.slice(i+1),auth.username,p[0]].join('|')];
+        total++;if(rec&&rec.records&&Object.keys(rec.records).length)done++;
+      });
+      return{total:total,done:done};
+    });
+  }
+  function show(p){
+    if(!p.total){box.className='cheer';return}
+    var all=p.done>=p.total,t=all?DONE[new Date().getDate()%DONE.length]:p.done===0?'ابدأ يومك بتسجيل حصتك الأولى، وشكراً لالتزامك 💪':'أحسنت! سجّلت '+p.done+' من '+p.total+' حصص اليوم، تبقّى '+(p.total-p.done)+' — واصل 👏';
+    box.innerHTML='<div class="ct">'+t+'</div><div class="cp"><i style="width:'+Math.round(p.done*100/p.total)+'%"></i></div><small>حصصك اليوم: '+p.done+' / '+p.total+'</small>';
+    box.className='cheer on';
+  }
+  function refresh(){return progress().then(function(p){show(p);return p}).catch(function(){})}
+  window.cheerAfterSave=function(){refresh().then(function(p){if(p&&p.total&&p.done>=p.total)toast(pick(DONE),true);else toast(pick(AFTER))})};
+  refresh();setInterval(function(){if(!document.hidden)refresh()},60000);
+})();
+</script></body></html>

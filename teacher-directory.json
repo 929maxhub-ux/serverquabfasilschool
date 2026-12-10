@@ -1,0 +1,442 @@
+[
+  {
+    "name": "سلطان بن سيف بن عبدالله الكثيري",
+    "username": "sultan.saif.kathiri",
+    "role": "التربية الإسلامية"
+  },
+  {
+    "name": "سلطان بن سيف بن سعيد القنوبي",
+    "username": "sultan.saif.qanubi",
+    "role": "التربية الإسلامية"
+  },
+  {
+    "name": "مبارك بن عامر بن مبارك الرواحي",
+    "username": "mubarak.amer.rawahi",
+    "role": "التربية الإسلامية"
+  },
+  {
+    "name": "انور بن جميل بن سعيد الداودى",
+    "username": "anwar.jamil.dawoodi",
+    "role": "التربية الإسلامية"
+  },
+  {
+    "name": "إبراهيم تامر صالح عبدالعال",
+    "username": "ibrahim.tamer.abdelaal",
+    "role": "التربية الإسلامية"
+  },
+  {
+    "name": "أيهم بن حبيب بن حمد الوهيبي",
+    "username": "ayham.habib.wahaibi",
+    "role": "التربية الإسلامية"
+  },
+  {
+    "name": "الوليد بن خالد بن سليمان الأسماعيلي",
+    "username": "alwalid.khalid.ismaili",
+    "role": "التربية الإسلامية"
+  },
+  {
+    "name": "حامد محمد محمود احمد",
+    "username": "hamed.mohammed.ahmed",
+    "role": "التربية الإسلامية"
+  },
+  {
+    "name": "حسام عبدالشهيد محمد أبوالعنين",
+    "username": "hossam.abdelshahid.abuelenein",
+    "role": "التربية الإسلامية"
+  },
+  {
+    "name": "اسلام السيد أبوالفتوح محمد فياض",
+    "username": "islam.elsayed.fayyad",
+    "role": "التربية الإسلامية"
+  },
+  {
+    "name": "أحمد بن هلال بن ناصر التمتمي",
+    "username": "ahmed.hilal.tamtami",
+    "role": "اللغة العربية"
+  },
+  {
+    "name": "عبد الستار محمد صالح المثلوتي",
+    "username": "abdulsattar.mathlouthi",
+    "role": "اللغة العربية"
+  },
+  {
+    "name": "اسعد بن هلال بن مبارك الهادى",
+    "username": "asad.hilal.hadi",
+    "role": "اللغة العربية"
+  },
+  {
+    "name": "فهد بن خميس بن خلفان الرحبى",
+    "username": "fahad.khamis.rahbi",
+    "role": "اللغة العربية"
+  },
+  {
+    "name": "سليمان بن سعيد بن حميد الهادى",
+    "username": "sulaiman.saeed.hadi",
+    "role": "اللغة العربية"
+  },
+  {
+    "name": "السيد حسين السيد حسين",
+    "username": "elsayed.hussein.hussein",
+    "role": "اللغة العربية"
+  },
+  {
+    "name": "وليد عبد النبي محمد عبد النبي",
+    "username": "walid.abdelnabi",
+    "role": "اللغة العربية"
+  },
+  {
+    "name": "هلال بن محمد بن عبدالله الهنائى",
+    "username": "hilal.mohammed.hinai",
+    "role": "اللغة العربية"
+  },
+  {
+    "name": "محمود أبراهيم إمبابي",
+    "username": "mahmoud.ibrahim.embabi",
+    "role": "اللغة العربية"
+  },
+  {
+    "name": "ثامر بن سعيد بن عبدالله المسكري",
+    "username": "thamer.saeed.maskari",
+    "role": "اللغة العربية"
+  },
+  {
+    "name": "عماد بن سعيد بن سالم القاسمي",
+    "username": "emad.saeed.qasimi",
+    "role": "اللغة العربية"
+  },
+  {
+    "name": "الخطاب بن ناصر بن رجب العلوي",
+    "username": "alkhattab.nasser.alawi",
+    "role": "اللغة العربية"
+  },
+  {
+    "name": "صهيب بن سعيد بن خلفان المعشري",
+    "username": "suhaib.saeed.maashari",
+    "role": "اللغة العربية"
+  },
+  {
+    "name": "محمد بن سعيد بن حميد السيابي",
+    "username": "mohammed.saeed.siyabi",
+    "role": "اللغة العربية"
+  },
+  {
+    "name": "حمد بن سالم بن عامر النوفلي",
+    "username": "hamad.salim.nofli",
+    "role": "اللغة العربية"
+  },
+  {
+    "name": "خالد بن خلفان بن راشد الحميدى",
+    "username": "khalid.khalfan.humaidi",
+    "role": "اللغة الإنجليزية"
+  },
+  {
+    "name": "سعيد بن سليمان عبدالله الناعبي",
+    "username": "saeed.sulaiman.naabi",
+    "role": "اللغة الإنجليزية"
+  },
+  {
+    "name": "عمار بن فرج السعداوي",
+    "username": "ammar.faraj.saadawi",
+    "role": "اللغة الإنجليزية"
+  },
+  {
+    "name": "اكرم العربي حمدي",
+    "username": "akram.arabi.hamdi",
+    "role": "اللغة الإنجليزية"
+  },
+  {
+    "name": "الحسين بن علي بن حميد الجهوري",
+    "username": "alhussain.ali.jahwari",
+    "role": "اللغة الإنجليزية"
+  },
+  {
+    "name": "أحمد مرزوقي",
+    "username": "ahmed.marzouki",
+    "role": "اللغة الإنجليزية"
+  },
+  {
+    "name": "عيد محمد سيد محمد",
+    "username": "eid.mohammed.mohammed",
+    "role": "اللغة الإنجليزية"
+  },
+  {
+    "name": "حسام الدين رمضان علي رمضان",
+    "username": "hossam.eldin.ramadan",
+    "role": "اللغة الإنجليزية"
+  },
+  {
+    "name": "زياد عمار أحمد القلمامي",
+    "username": "ziyad.ammar.qalamami",
+    "role": "اللغة الإنجليزية"
+  },
+  {
+    "name": "ياسر جابر زكي رمضان",
+    "username": "yasser.jaber.ramadan",
+    "role": "اللغة الإنجليزية"
+  },
+  {
+    "name": "سالم بن خليفة بن سالم الغسيني",
+    "username": "salim.khalifa.ghusaini",
+    "role": "اللغة الإنجليزية"
+  },
+  {
+    "name": "أنس بن بدر بن عبدالله البلوشي",
+    "username": "anas.badr.balushi",
+    "role": "اللغة الإنجليزية"
+  },
+  {
+    "name": "جمال عبدالعال سيد سيد",
+    "username": "jamal.abdelaal.sayed",
+    "role": "الرياضيات"
+  },
+  {
+    "name": "زين العابدين محمد الجميل أحمد",
+    "username": "zainelabdin.ahmed",
+    "role": "الرياضيات"
+  },
+  {
+    "name": "إبراهيم بن سالم بن مياه البلوشي",
+    "username": "ibrahim.salim.balushi",
+    "role": "الرياضيات"
+  },
+  {
+    "name": "ممدوح عبدالدايم محمد",
+    "username": "mamdouh.abdeldaim.mohammed",
+    "role": "الرياضيات"
+  },
+  {
+    "name": "مختار محمد حسن عبداللطيف",
+    "username": "mokhtar.mohammed.abdellatif",
+    "role": "الرياضيات"
+  },
+  {
+    "name": "على بن ناصر بن على الهادى",
+    "username": "ali.nasser.hadi",
+    "role": "الرياضيات"
+  },
+  {
+    "name": "إبراهيم أحمد أحمد سالم",
+    "username": "ibrahim.ahmed.salem",
+    "role": "الرياضيات"
+  },
+  {
+    "name": "نبيل بن نبى بخش البلوشى",
+    "username": "nabil.nabi.balushi",
+    "role": "الرياضيات"
+  },
+  {
+    "name": "عماد العروسي النوري",
+    "username": "emad.arousi.nouri",
+    "role": "الرياضيات"
+  },
+  {
+    "name": "أيمن طه جابر محمد",
+    "username": "ayman.taha.mohammed",
+    "role": "الرياضيات"
+  },
+  {
+    "name": "محمد السيد عبدالصبور محمد",
+    "username": "mohammed.elsayed.mohammed",
+    "role": "الرياضيات"
+  },
+  {
+    "name": "أيمن محمد سيد أحمد",
+    "username": "ayman.mohammed.ahmed",
+    "role": "الرياضيات"
+  },
+  {
+    "name": "خالد موسى سفينة",
+    "username": "khalid.musa.safina",
+    "role": "الرياضيات"
+  },
+  {
+    "name": "محمد خليل محمد السيد",
+    "username": "mohammed.khalil.elsayed",
+    "role": "الرياضيات"
+  },
+  {
+    "name": "هلال بن أحمد بن محمد الوهيبي",
+    "username": "hilal.ahmed.wahaibi",
+    "role": "الرياضيات"
+  },
+  {
+    "name": "لؤي بن إبراهيم بن سالم البلوشي",
+    "username": "louay.ibrahim.balushi",
+    "role": "الرياضيات"
+  },
+  {
+    "name": "عماد صالح خليفة حسبو",
+    "username": "emad.saleh.hasbo",
+    "role": "فيزياء"
+  },
+  {
+    "name": "اسلام أحمد السيد علي",
+    "username": "islam.ahmed.ali",
+    "role": "أحياء"
+  },
+  {
+    "name": "ايليا عبدالمعبود عبيدالله ابراهيم",
+    "username": "elia.abdelmaboud.ibrahim",
+    "role": "كيمياء"
+  },
+  {
+    "name": "يونس بن سالم بن خلفان الصلتي",
+    "username": "yunus.salim.salti",
+    "role": "العلوم"
+  },
+  {
+    "name": "أحمد فتحي عبدالبصير سيف",
+    "username": "ahmed.fathi.seif",
+    "role": "كيمياء"
+  },
+  {
+    "name": "هاني عبدالقادر عماري",
+    "username": "hani.abdelqader.ammari",
+    "role": "كيمياء"
+  },
+  {
+    "name": "عبدالستار زروق أحمد ربيعي",
+    "username": "abdulsattar.zarrouk.rabii",
+    "role": "فيزياء"
+  },
+  {
+    "name": "عبدالعزيز يحيى عبد الفضيل",
+    "username": "abdulaziz.yahya.alfadil",
+    "role": "فيزياء"
+  },
+  {
+    "name": "سامح محمد عبدالرؤف حمود",
+    "username": "sameh.mohammed.hammoud",
+    "role": "كيمياء"
+  },
+  {
+    "name": "طارق مبارك علوي",
+    "username": "tariq.mubarak.alawi",
+    "role": "فيزياء"
+  },
+  {
+    "name": "سامي أحمد غريبي",
+    "username": "sami.ahmed.gharibi",
+    "role": "أحياء"
+  },
+  {
+    "name": "توفيق محمود حسن شريح",
+    "username": "tawfiq.mahmoud.sharih",
+    "role": "أحياء"
+  },
+  {
+    "name": "أحمد محمد سيف الدين يوسف",
+    "username": "ahmed.mohammed.youssef",
+    "role": "أحياء"
+  },
+  {
+    "name": "بسام عبدالله عبدالعزيز العجوز",
+    "username": "bassam.abdullah.ajouz",
+    "role": "أحياء"
+  },
+  {
+    "name": "عصام ربيع عبدالتواب",
+    "username": "essam.rabie.abdeltawab",
+    "role": "كيمياء"
+  },
+  {
+    "name": "أحمد عامر خليفه الهنائي",
+    "username": "ahmed.amer.hinai",
+    "role": "الدراسات الاجتماعية"
+  },
+  {
+    "name": "محمد بن سعيد بن حميد الوهيبى",
+    "username": "mohammed.saeed.wahaibi",
+    "role": "الدراسات الاجتماعية"
+  },
+  {
+    "name": "الحبيب ضوء مختار",
+    "username": "alhabib.daou.mokhtar",
+    "role": "الدراسات الاجتماعية"
+  },
+  {
+    "name": "فهد جمعة سعيد الفراجي",
+    "username": "fahad.juma.farraji",
+    "role": "الدراسات الاجتماعية"
+  },
+  {
+    "name": "عزان بن عبدالله بن مبارك الرحبي",
+    "username": "azzan.abdullah.rahbi",
+    "role": "الدراسات الاجتماعية"
+  },
+  {
+    "name": "قناوي محمد عبدالدايم",
+    "username": "qenawi.mohammed.abdeldaim",
+    "role": "الدراسات الاجتماعية"
+  },
+  {
+    "name": "محمود خالد أحمد عبدالمغيث",
+    "username": "mahmoud.khalid.abdelmoghith",
+    "role": "الدراسات الاجتماعية"
+  },
+  {
+    "name": "عبدالله بن سيف بن علي المقبالي",
+    "username": "abdullah.saif.maqbali",
+    "role": "تقنية المعلومات"
+  },
+  {
+    "name": "صهيب بن إبراهيم بن محمد الوهيبي",
+    "username": "suhaib.ibrahim.wahaibi",
+    "role": "تقنية المعلومات"
+  },
+  {
+    "name": "أسامة عبدالمنعم حلمى محمد",
+    "username": "osama.abdelmoneim.mohammed",
+    "role": "تقنية المعلومات"
+  },
+  {
+    "name": "ناصر بن صالح بن ناصر الوهيبي",
+    "username": "nasser.saleh.wahaibi",
+    "role": "تقنية المعلومات"
+  },
+  {
+    "name": "ياسر بن أحمد بن محمد المهري",
+    "username": "yasser.ahmed.mahri",
+    "role": "الرياضة المدرسية"
+  },
+  {
+    "name": "عدنان بن عدنان بن سالم المسكري",
+    "username": "adnan.adnan.maskari",
+    "role": "الرياضة المدرسية"
+  },
+  {
+    "name": "محمد بن سالم بن مبارك الحديدي",
+    "username": "mohammed.salim.hadidi",
+    "role": "الرياضة المدرسية"
+  },
+  {
+    "name": "بدر بن حمد بن سيف الاخزمى",
+    "username": "badr.hamad.akhzami",
+    "role": "المهارات الحياتية"
+  },
+  {
+    "name": "عماد الدين أبو العباس",
+    "username": "emad.eldin.abbas",
+    "role": "الفنون التشكيلية"
+  },
+  {
+    "name": "الحارث بن عماد بن جمعة العريمي",
+    "username": "alharith.emad.areimi",
+    "role": "الفنون التشكيلية"
+  },
+  {
+    "name": "محمد موسى كمال موسى البشلاوي",
+    "username": "mohammed.musa.bishlawi",
+    "role": "المهارات الموسيقية"
+  },
+  {
+    "name": "حسام الدين محمد سعد فؤاد حسن",
+    "username": "hossam.eldin.hassan",
+    "role": "المهارات الموسيقية"
+  },
+  {
+    "name": "عرفة سعدي",
+    "username": "arafa.saadi",
+    "role": "الدراسات الاجتماعية"
+  }
+]

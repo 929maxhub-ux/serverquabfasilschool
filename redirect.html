@@ -1,0 +1,2 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl"><head><meta charset="UTF-8"><title>إعادة التوجيه</title></head><body><p>إعادة التوجيه....</p><script>let auth;try{auth=JSON.parse(localStorage.getItem('workstationAuth')||'null')}catch(e){}setTimeout(()=>window.location.replace(auth&&auth.target?auth.target:'login.html'),500);</script></body></html>
